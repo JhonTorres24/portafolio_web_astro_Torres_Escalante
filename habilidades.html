@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Habilidades · Portafolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  
+  <!-- Tu CSS personalizado -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class=""></i> Mi Portafolio
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobremi.html">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="habilidades.html">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center">
+          <h1 class="display-4 fw-bold animate__animated animate__fadeInDown">Mis Habilidades</h1>
+          <p class="lead animate__animated animate__fadeInUp animate__delay-1s">
+            Tecnologías, lenguajes y herramientas que domino y utilizo en mis proyectos.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="main-content">
+    <div class="container py-5">
+      <div class="row g-4">
+        <!-- Tarjeta de Tecnologías -->
+        <div class="col-md-6" data-aos="fade-right">
+          <div class="skills-card p-4 h-100">
+            <h3 class="h4 mb-4"><i class="fas fa-laptop-code me-2"></i>Tecnologías & Lenguajes</h3>
+
+            <div class="skill-category mb-4">
+              <h5 class="h6 mb-3">Lenguajes de Programación</h5>
+              <div class="skills-tags">
+                <span class="skill-tag">C++</span>
+                <span class="skill-tag">Python</span>
+              </div>
+            </div>
+
+            <div class="skill-category mb-4">
+              <h5 class="h6 mb-3">Desarrollo Móvil</h5>
+              <div class="skills-tags">
+                <span class="skill-tag">MIT App Inventor</span>
+                <span class="skill-tag">Lógica con Bloques</span>
+                <span class="skill-tag">Diseño de Interfaces</span>
+              </div>
+            </div>
+
+            <div class="skill-category">
+              <h5 class="h6 mb-3">Herramientas</h5>
+              <div class="skills-tags">
+                <span class="skill-tag">Visual Studio Code</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta de Niveles -->
+        <div class="col-md-6" data-aos="fade-left" data-aos-delay="200">
+          <div class="skills-card p-4 h-100">
+            <h3 class="h4 mb-4"><i class="fas fa-chart-line me-2"></i>Niveles de Dominio</h3>
+
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between mb-2">
+                <label class="form-label mb-0">C++</label>
+                <span class="skill-percentage">40%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar bg-primary" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between mb-2">
+                <label class="form-label mb-0">Python</label>
+                <span class="skill-percentage">60%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar bg-success" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between mb-2">
+                <label class="form-label mb-0">MIT App Inventor</label>
+                <span class="skill-percentage">75%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar bg-info" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between mb-2">
+                <label class="form-label mb-0">Diseño UI/UX</label>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar bg-warning" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="d-flex justify-content-between mb-2">
+                <label class="form-label mb-0">Trabajo en Equipo</label>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar bg-secondary" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container text-center">
+      <div class="social-links">
+        <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:jhontorresescalante64@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="#" target="_blank"><i class="fas fa-globe"></i></a>
+      </div>
+      
+      <p class="mb-0">&copy; 2025 Torres Escalante Jhon Jaime. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true,
+      easing: 'ease-out-cubic'
+    });
+  </script>
+  
+  <!-- Tu JS personalizado -->
+  <script src="js/script.js"></script>
+</body>
+</html>
